@@ -26,11 +26,11 @@ But if I lose my personal photo dump, I will be sad. Maybe it's the stories, or 
 
 ## 2. Can AI create a hit movie, and will you watch it?
 
-Movies are stories. With video generation models, we now see so many AI-generated videos. But are they valuable to us? They are an amusement. We don't go back and rewatch them many times.
+Movies are stories. And if there is something we love, it's stories.
 
-Real actors and a real story carry meaning.
+I don't believe we love a movie just because it was made by humans. Humans make so many bad movies too.
 
-Animated movies are a great example. They are fully artificial, and they tell fiction. Yet we still love them, because their stories are relatable.
+Then does it need real actors acting? Is that what makes a movie valuable to watch? But we have always had animated movies, and we love them. So that's not right either.
 
-So it's not about being AI-generated or not. The meaning behind a thing is what makes it valuable.
+Then it must be the story, and the meaning behind it. It's not about being AI-generated or not.
 
