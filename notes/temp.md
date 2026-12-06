@@ -1,4 +1,4 @@
-# temp (thought dump)
+# Why do we fear AI? (thought dump)
 
 Raw notes. Not a post yet. Nothing here is final.
 
