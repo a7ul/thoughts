@@ -63,7 +63,7 @@ Raw notes. Not a post yet. Nothing here is final.
 
 **Intelligence = person + tools (follows on from the above)**
 
-- I believe we now see intelligence as one combined unit: a person's intellect + their ability to use the tools available to them.
+- Intelligence has always been one combined unit: a person's intellect + the tools available to them. That combination is what moved us forward.
 - In effect, I believe:
   - we might stop thinking about code quality, or how code is crafted
   - we might stop thinking about how to put keyframes on a video editor timeline
