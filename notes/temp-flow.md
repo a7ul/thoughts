@@ -50,15 +50,15 @@ But Socrates didn't know about AI. He couldn't ever have imagined it. So let's t
 
 When calculators came, anyone could suddenly do 104223.232 * 2232.4223 in under 10 seconds. Today, if you see someone do that without a calculator, you would still double-check the answer with one. You don't treat people as dumb for using a calculator to do this. You still appreciate people who can do it fast by hand. But you don't consider them efficient.
 
-My generation was the first to grow up with social media and phones. When they came, people feared they would cause distraction. They do, of course. But they also opened up information to everyone.
+My generation was the first to grow up with phones and social media. People feared they would distract us. They did. But they also put the world's information in everyone's pocket.
 
-Newer generations were born with these tools as the first thing they saw. People said it would make them lazy. Honestly, they use these tools much better and more efficiently, from a young age. They navigate things much faster than I do. I think they trained their brains, from a younger age, to work well with these tools.
+The generations after us were born with these tools in their hands, and people said it would make them lazy. It didn't. They use these tools far better than I do, and they navigate things much faster. They trained their brains for these tools from a young age.
 
-Sure, they didn't have to go through the hardship of checking every answer in an encyclopedia, or looking through random bits and pieces to piece together the final answer. So you lose all the surrounding information. You lose the nuances. You arrive at the answer faster, but you lose the how, the why, and the background story behind it.
+Sure, there's a cost. They never had to dig through an encyclopedia, or piece an answer together from random bits and pieces. They get to the answer faster, but they miss what's around it: the nuance, the how, the why, and the story behind it.
 
-In effect, I believe we might stop thinking about code quality, or how code is crafted. We might stop thinking about how to put keyframes on a video editor timeline. We might stop thinking about how things work in depth.
+AI will do the same to us. We might stop thinking about how code is crafted. We might stop placing keyframes on a video editor's timeline. We might stop learning how things work in depth.
 
-On the other hand, we will become really great at using the new tools. If we treat AI as a tool to automate, we will train our brains to be efficient at using it.
+But in return, we'll get really good at using the new tools. If we treat AI as a tool to automate with, our brains will adapt to it, just like theirs did.
 
 ## 4. So what is it?
 
