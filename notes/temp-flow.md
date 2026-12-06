@@ -32,5 +32,7 @@ I don't believe we love a movie just because it was made by humans. If that were
 
 Then does it need real actors acting? But we have always had animated movies, and we love them. So that's not right either.
 
-Then it must be the story, and the meaning behind it.
+Then it must be the story, the script, right? But AI is great at writing.
+
+But a hit movie has something out of the ordinary, some sense of originality, that makes it different. This is where AI has its biggest disadvantage. It's great at producing ideas within a realm of possibilities, and it prefers the most probable outcomes over unexpected ones.
 
