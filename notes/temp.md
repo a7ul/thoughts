@@ -61,3 +61,13 @@ Raw notes. Not a post yet. Nothing here is final.
   - checking every answer in an encyclopedia, or
   - in coding: writing every function by hand, crafting every line of code with care and best practices, etc.
 
+**Intelligence = person + tools (follows on from the above)**
+
+- I believe we now see intelligence as one combined unit: a person's intellect + their ability to use the tools available to them.
+- In effect, I believe:
+  - we might stop thinking about code quality, or how code is crafted
+  - we might stop thinking about how to put keyframes on a video editor timeline
+  - we might stop thinking about how things work in depth
+- On the other hand, we will become really great at using the new tools (AI).
+- If we treat AI as a tool to automate, we will train our brains to be efficient at using the new tool.
+
