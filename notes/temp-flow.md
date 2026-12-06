@@ -84,4 +84,4 @@ So what happens when our tools get smarter?
 
 This time, it's not just one thing that gets cheaper, like a flight or a car. Building new tools itself has become cheap. That in turn makes achieving new objectives cheap. And it accelerates our tool-building capabilities even further.
 
-Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Be it getting a manager for your personal finances, building a business, or creating content.
+Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.
