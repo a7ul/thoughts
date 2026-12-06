@@ -28,7 +28,7 @@ But if I lose my personal photo dump, I will be sad. Maybe it's the stories, or 
 
 Movies are stories. And if there is something we love, it's stories.
 
-I don't believe we love a movie just because it was made by humans. Humans make so many bad movies too.
+I don't believe we love a movie just because it was made by humans. If that were true, we wouldn't have so many shitty movies that no one wants to watch.
 
 Then does it need real actors acting? Is that what makes a movie valuable to watch? But we have always had animated movies, and we love them. So that's not right either.
 
