@@ -84,7 +84,7 @@ For the first time, our tools have become smart enough to build more tools for u
 
 That's not just a better tool. That changes how fast everything moves from here.
 
-## 5. Many things are going to get cheaper
+## 5. Age of abundance
 
 Every time our tools got an upgrade, things that only a few could access got distributed to the masses.
 
