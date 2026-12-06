@@ -8,3 +8,5 @@ The other day I was reading about how scary the world has become, given AI is no
 
 When I tried to stretch the question a bit, here are a few things that popped up, which I thought would be fun to write down.
 
+## 1. If anyone can fake a photo, are photos still worth anything?
+
