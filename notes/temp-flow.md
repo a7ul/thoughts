@@ -96,4 +96,4 @@ This time, it's not just one thing that gets cheaper, like a flight or a car. Bu
 
 Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.
 
-And over time, we will just get better at using our new tools.
+We've done this with every tool we've ever built. Over time, we will get better at using these new tools too.
