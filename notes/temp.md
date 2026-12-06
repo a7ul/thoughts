@@ -23,3 +23,14 @@ Raw notes. Not a post yet. Nothing here is final.
 - If a song is relatable and has a story behind it, it sticks.
 - Humans love relatable, original stories. Those stories carry meaning and value.
 
+### 3. Movies
+
+- Movies are stories.
+- With video generation models, we now see so many AI-generated videos. But are they valuable to us?
+  - They are an amusement. We don't go back and rewatch them many times.
+- Real actors and a real story carry meaning.
+- Animated movies are a great example.
+  - They are fully artificial, and they tell fiction.
+  - We still love them, because their stories are relatable.
+- **So it's not about being AI-generated or not. The meaning behind a thing is what makes it valuable.**
+
