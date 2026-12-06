@@ -64,6 +64,7 @@ Raw notes. Not a post yet. Nothing here is final.
 **Intelligence = person + tools (follows on from the above)**
 
 - Intelligence has always been one combined unit: a person's intellect + the tools available to them. That combination is what moved us forward.
+- With AI, the tools just got 10x better.
 - In effect, I believe:
   - we might stop thinking about code quality, or how code is crafted
   - we might stop thinking about how to put keyframes on a video editor timeline
