@@ -95,3 +95,9 @@ Raw notes. Not a post yet. Nothing here is final.
     - Building apps and businesses (initial capital requirements have dropped significantly)
     - And so on
 
+### 7. Treat AI as part of our tools, not something to compare with
+
+- I think we should treat AI as part of our tools, and part of us, rather than something we need to compare ourselves with.
+- We don't compare ourselves with a calculator anymore. We just treat it as a tool that we use.
+- Similarly, we should treat AI as a tool we created for ourselves: an extension of our ever-growing inventory.
+
