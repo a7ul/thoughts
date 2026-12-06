@@ -82,8 +82,7 @@ Raw notes. Not a post yet. Nothing here is final.
 
 - Every time our tools got an upgrade, things that only a few could access got distributed to the masses.
 - Examples:
-  - Airplane rides
+  - Airplane rides and tourism: flying, and travelling to destinations, became cheap
   - Personal cars
-  - Tourism: travelling to destinations became cheaper
   - Portraits
 
