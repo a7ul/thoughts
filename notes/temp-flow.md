@@ -62,4 +62,4 @@ On the other hand, we will become really great at using the new tools. If we tre
 
 ## 4. So what is it?
 
-Maybe we are scared because we think our edge in the animal kingdom is that we can think things through. That we are more intelligent than other animals?
+Maybe we're scared because we've always believed our edge over other animals is our intelligence: that we can think things through.
