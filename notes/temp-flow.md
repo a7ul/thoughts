@@ -45,3 +45,5 @@ I hear this quite often, and I get the fear. But when I hear it, I also remember
 
 > Around 2,400 years ago, Socrates worried that writing would make people forgetful, because they would stop using their memories.
 
+
+But Socrates didn't know about AI. He couldn't ever have imagined it. So let's think from our current timeline.
