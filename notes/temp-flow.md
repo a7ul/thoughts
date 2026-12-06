@@ -38,3 +38,6 @@ But a hit movie has something out of the ordinary, some sense of originality, th
 
 
 I think it's not about whether a movie was crafted with AI or not. It has always been about originality, craft, and meaning that we relate to. With AI, the cost of making a movie has dropped. But making hits is still as hard as before.
+
+## 3. Is AI making us dumb?
+
