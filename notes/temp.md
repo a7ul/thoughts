@@ -84,4 +84,6 @@ Raw notes. Not a post yet. Nothing here is final.
 - Examples:
   - Airplane rides
   - Personal cars
+  - Tourism: travelling to destinations became cheaper
+  - Portraits
 
