@@ -73,3 +73,15 @@ Sure, what it means to be intelligent will change. It moves from who can do the 
 I think we should stop comparing AI with humans. You don't compare a calculator with a human anymore, do you? In the same way, what if we just treat AI as an extension of our ever-growing inventory of tools?
 
 With one exception: our tools have become smarter too, and they can create more tools for us.
+
+## 5. Many things are going to get cheaper
+
+Every time our tools got an upgrade, things that only a few could access got distributed to the masses.
+
+Not long ago, flying to another country and travelling to new destinations was only for the rich. So was owning a personal car. So was having a portrait of yourself. Today, most people have all three.
+
+So what happens when our tools get smarter?
+
+This time, it's not just one thing that gets cheaper, like a flight or a car. Building new tools itself has become cheap. That in turn makes achieving new objectives cheap. And it accelerates our tool-building capabilities even further.
+
+Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Personal finance. Building apps and businesses, now that the initial capital requirements have dropped significantly. And so on.
