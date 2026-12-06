@@ -62,19 +62,27 @@ On the other hand, we will become really great at using the new tools. If we tre
 
 ## 4. So what is it?
 
-Maybe we're scared because we've always believed our edge over other animals is our intelligence: that we can think things through.
+Maybe we're scared because we've always believed that our edge over other animals is our intelligence. We can think things through. They can't.
 
-And now our tools might be more intelligent than us. But we had the same fear when our tools got stronger than us.
+And now our tools might be more intelligent than us.
 
-But maybe it never was just intelligence. It has always been our intelligence plus the tools we built and used.
+But we've been here before. When our machines became stronger than us, we had the same fear. They could lift, pull and carry more than any of us ever could. We didn't become weaker. We learned to use them, and we built the modern world with them.
 
-Now, if we consider AI as another tool in our arsenal, in net effect we just became 10x more efficient and powerful.
+So maybe our edge was never just intelligence. It has always been our intelligence plus the tools we built and used. A human alone can't fly, cross an ocean, or talk to someone on the other side of the world. A human with the right tools can do all of it.
 
-Sure, what it means to be intelligent will change. It moves from who can do the task by hand, to who can use the new tools more efficiently.
+If we look at AI as just another tool in that arsenal, then in net effect we just became 10x more efficient and powerful.
 
-I think we should stop comparing AI with humans. You don't compare a calculator with a human anymore, do you? In the same way, what if we just treat AI as an extension of our ever-growing inventory of tools?
+Sure, what it means to be intelligent will change. It will move from who can do the task by hand, to who can use the new tools best.
 
-With one exception: our tools have become smarter too, and they can create more tools for us.
+That's why I think we should stop comparing AI with humans. You don't compare yourself with a calculator anymore, do you? You just use it. What if we treated AI the same way: as one more tool in our ever-growing inventory?
+
+With one big exception.
+
+Every tool we have ever had, we had to build ourselves. A hammer never made a better hammer. A calculator never designed the next calculator. Every single upgrade, from the wheel to the internet, had to come from a human mind, one at a time.
+
+For the first time, our tools have become smart enough to build more tools for us. And those tools can help build the next ones.
+
+That's not just a better tool. That changes how fast everything moves from here.
 
 ## 5. Many things are going to get cheaper
 
