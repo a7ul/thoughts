@@ -83,4 +83,5 @@ Raw notes. Not a post yet. Nothing here is final.
 - Every time our tools got an upgrade, things that only a few could access got distributed to the masses.
 - Examples:
   - Airplane rides
+  - Personal cars
 
