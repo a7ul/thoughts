@@ -68,6 +68,9 @@ Raw notes. Not a post yet. Nothing here is final.
 - Over time, we will just get better at using our new tools.
 - I think what scares us all is that the tools we have might be more intelligent than us.
   - But it was the same when our tools got stronger than us.
+- Maybe we always took pride that what separated us from other animals was our intelligence.
+- But maybe it wasn't just intelligence. It was our intelligence and our tools.
+- Now our tools got intelligent too.
 - In effect, I believe:
   - we might stop thinking about code quality, or how code is crafted
   - we might stop thinking about how to put keyframes on a video editor timeline
