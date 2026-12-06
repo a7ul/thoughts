@@ -84,4 +84,4 @@ So what happens when our tools get smarter?
 
 This time, it's not just one thing that gets cheaper, like a flight or a car. Building new tools itself has become cheap. That in turn makes achieving new objectives cheap. And it accelerates our tool-building capabilities even further.
 
-Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Personal finance. Building apps and businesses, now that the initial capital requirements have dropped significantly. And so on.
+Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Think of having someone manage your personal finances, or building an app or a business without needing a lot of capital to start.
