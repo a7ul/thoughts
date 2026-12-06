@@ -24,8 +24,6 @@ I can generate a photo of me next to the Antarctic ice sheet, or on Mars. It is 
 
 But if I lose my personal photo dump, I will be sad. Maybe it's the stories, or the fact that you can't replicate that moment easily, that makes it valuable.
 
-## 2. If anyone can make a song, are songs still worth anything?
-
 The creator economy exploded. We have so many songs now, and making them became cheap.
 
 Yet we still cherish old songs. And we cherish new songs that have a meaning and are relatable.
