@@ -41,3 +41,8 @@ I think it's not about whether a movie was crafted with AI or not. It has always
 
 ## 3. Is AI making us dumb?
 
+I hear this quite often, and I get the fear. But I also heard this quote somewhere. Socrates, about writing:
+
+> "This discovery of yours will create forgetfulness in the learners' souls, because they will not use their memories."
+> (Plato, *Phaedrus*. TODO: check the exact wording and translation.)
+
