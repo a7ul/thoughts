@@ -63,3 +63,9 @@ On the other hand, we will become really great at using the new tools. If we tre
 ## 4. So what is it?
 
 Maybe we're scared because we've always believed our edge over other animals is our intelligence: that we can think things through.
+
+But maybe it never was just intelligence. It has always been our intelligence plus the tools we built and used.
+
+Now, if we consider AI as another tool in our arsenal, in net effect we just became 10x more efficient and powerful.
+
+Sure, what it means to be intelligent will change. It moves from who can do the task by hand, to who can use the new tools more efficiently.
