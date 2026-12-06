@@ -59,3 +59,7 @@ Sure, they didn't have to go through the hardship of checking every answer in an
 In effect, I believe we might stop thinking about code quality, or how code is crafted. We might stop thinking about how to put keyframes on a video editor timeline. We might stop thinking about how things work in depth.
 
 On the other hand, we will become really great at using the new tools. If we treat AI as a tool to automate, we will train our brains to be efficient at using it.
+
+## 4. So what is it?
+
+Maybe we are scared because we think our edge in the animal kingdom is that we can think things through. That we are more intelligent than other animals?
