@@ -47,3 +47,15 @@ I hear this quite often, and I get the fear. But when I hear it, I also remember
 
 
 But Socrates didn't know about AI. He couldn't ever have imagined it. So let's think from our current timeline.
+
+When calculators came, anyone could suddenly do 104223.232 * 2232.4223 in under 10 seconds. Today, if you see someone do that without a calculator, you would still double-check the answer with one. You don't treat people as dumb for using a calculator to do this. You still appreciate people who can do it fast by hand. But you don't consider them efficient.
+
+My generation was the first to grow up with social media and phones. When they came, people feared they would cause distraction. They do, of course. But they also opened up information to everyone.
+
+Newer generations were born with these tools as the first thing they saw. People said it would make them lazy. Honestly, they use these tools much better and more efficiently, from a young age. They navigate things much faster than we would. I think they trained their brains, from a younger age, to work well with these tools.
+
+Sure, this comes at a cost. They don't go through the hardship of checking every answer in an encyclopedia. And in coding, of writing every function by hand, crafting every line of code with care and best practices.
+
+In effect, I believe we might stop thinking about code quality, or how code is crafted. We might stop thinking about how to put keyframes on a video editor timeline. We might stop thinking about how things work in depth.
+
+On the other hand, we will become really great at using the new tools. If we treat AI as a tool to automate, we will train our brains to be efficient at using it.
