@@ -13,3 +13,13 @@ Raw notes. Not a post yet. Nothing here is final.
   - I might look at it and feel amused. But I have no urge to protect it, or to store it safely in the cloud so it doesn't get deleted.
 - If I lose my personal photo dump, I will be sad.
 
+### 2. Songs and audio
+
+- The creator economy exploded. We have so many songs now.
+- We still cherish old songs.
+- We cherish new songs that have a meaning and are relatable.
+- Making songs became cheap.
+- AI songs are amusing, but they don't seem to stick as much. There is no real story behind them.
+- If a song is relatable and has a story behind it, it sticks.
+- Humans love relatable, original stories. Those stories carry meaning and value.
+
