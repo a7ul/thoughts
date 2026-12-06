@@ -65,6 +65,9 @@ Raw notes. Not a post yet. Nothing here is final.
 
 - Intelligence has always been one combined unit: a person's intellect + the tools available to them. That combination is what moved us forward.
 - With AI, the tools just got 10x better.
+- Over time, we will just get better at using our new tools.
+- I think what scares us all is that the tools we have might be more intelligent than us.
+  - But it was the same when our tools got stronger than us.
 - In effect, I believe:
   - we might stop thinking about code quality, or how code is crafted
   - we might stop thinking about how to put keyframes on a video editor timeline
