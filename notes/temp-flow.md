@@ -96,4 +96,4 @@ This time, it's not just one thing that gets cheaper, like a flight or a car. Bu
 
 Which means: in a short time span, services that only a few in the world experience today can be experienced by most people. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.
 
-We've done this with every tool we've ever built. Over time, we will get better at using these new tools too. And we finally get the opportunity to tackle the hairy, large-scale problems.
+We've learned to use every tool we've ever built, and we'll learn to use this one too. And for the first time, we'll have the means to take on the big, hairy problems we've always put off.
