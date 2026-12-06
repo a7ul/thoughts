@@ -83,5 +83,15 @@ What changes if you look at it that way?
 
 ## So, why do we fear AI?
 
-I'll leave that one with you.
+Here's where my questions take me.
+
+We fear AI because we compare ourselves with it. We put ourselves on one side and AI on the other, and we ask who is smarter.
+
+But that was never the right comparison. It has always been our intelligence plus our tools that moved us forward. AI is the next tool on that list. It's a tool that just got 10x better.
+
+And what does that tool actually do? **AI just makes things cheap.** Photos, songs, movies, apps, even whole businesses. It doesn't make them meaningful. The meaning, the story, the reason something matters to someone: that's still on us.
+
+Every time our tools got better, things that only a few could have reached most people. AI will do the same, only faster. Because this time the tool builds more tools.
+
+So I don't think we should fear it. I think we should do what we did with the calculator. Stop comparing ourselves with it. Add it to the toolbox. And get really good at using it.
 
