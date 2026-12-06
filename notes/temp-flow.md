@@ -52,7 +52,7 @@ When calculators came, anyone could suddenly do 104223.232 * 2232.4223 in under 
 
 My generation was the first to grow up with social media and phones. When they came, people feared they would cause distraction. They do, of course. But they also opened up information to everyone.
 
-Newer generations were born with these tools as the first thing they saw. People said it would make them lazy. Honestly, they use these tools much better and more efficiently, from a young age. They navigate things much faster than we would. I think they trained their brains, from a younger age, to work well with these tools.
+Newer generations were born with these tools as the first thing they saw. People said it would make them lazy. Honestly, they use these tools much better and more efficiently, from a young age. They navigate things much faster than I do. I think they trained their brains, from a younger age, to work well with these tools.
 
 Sure, this comes at a cost. They don't go through the hardship of checking every answer in an encyclopedia. And in coding, of writing every function by hand, crafting every line of code with care and best practices.
 
