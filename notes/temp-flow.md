@@ -58,8 +58,6 @@ Sure, there's a cost. They never had to dig through an encyclopedia, or piece an
 
 AI will do the same to us. We might stop thinking about how code is crafted. We might stop placing keyframes on a video editor's timeline. We might stop learning how things work in depth.
 
-But in return, we'll get really good at using the new tools. If we treat AI as a tool to automate with, our brains will adapt to it, just like theirs did.
-
 And that frees us up to tackle the harder problems we face.
 
 ## 4. So what is it?
