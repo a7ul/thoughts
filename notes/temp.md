@@ -89,4 +89,9 @@ Raw notes. Not a post yet. Nothing here is final.
   - Building new tools has become cheap.
   - That in turn makes achieving new objectives cheap.
   - And it accelerates our tool-building capabilities.
+- Which means: in a short time span, services that only a few in the world experience today can be experienced by most people.
+  - Some examples:
+    - Personal finance
+    - Building apps and businesses (initial capital requirements have dropped significantly)
+    - And so on
 
