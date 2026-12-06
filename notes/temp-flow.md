@@ -14,3 +14,11 @@ When I doom scroll now, I can see that a decent portion of my feed is AI-generat
 
 Now anyone can generate a quality piece of art, or a photo, quickly. Almost all new trends are AI-generated photos.
 
+Which begs the question: are photos still worth anything?
+
+Taking photos has become cheap. Yet we still treasure our trip photos, and drawings someone made of us. I find them invaluable. They are cheap and easy to take, but extremely difficult to replicate.
+
+If a photo is AI-generated, its value drops. I can generate a photo of me next to the Antarctic ice sheet, or on Mars. It is not valuable to me. I might look at it and feel amused. But I have no urge to protect it, or to store it safely in the cloud so it doesn't get deleted.
+
+But if I lose my personal photo dump, I will be sad.
+
