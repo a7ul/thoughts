@@ -85,4 +85,8 @@ Raw notes. Not a post yet. Nothing here is final.
   - Airplane rides and tourism: flying, and travelling to destinations, became cheap
   - Personal cars
   - Portraits
+- Similarly with AI:
+  - Building new tools has become cheap.
+  - That in turn makes achieving new objectives cheap.
+  - And it accelerates our tool-building capabilities.
 
