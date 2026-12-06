@@ -10,3 +10,5 @@ When I tried to stretch the question a bit, here are a few things that popped up
 
 ## 1. If anyone can fake a photo, are photos still worth anything?
 
+When I doom scroll now, I can see that a decent portion of my feed is AI-generated, or at least edited with AI.
+
