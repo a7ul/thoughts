@@ -41,5 +41,7 @@ I think it's not about whether a movie was crafted with AI or not. It has always
 
 ## 3. Is AI making us dumb?
 
-I hear this quite often, and I get the fear. But when I hear it, I also remember something I read about Socrates. He worried that writing would make people forgetful, because they would stop using their memories.
+I hear this quite often, and I get the fear. But when I hear it, I also remember something I read about Socrates:
+
+> He worried that writing would make people forgetful, because they would stop using their memories.
 
