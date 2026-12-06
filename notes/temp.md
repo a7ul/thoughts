@@ -38,3 +38,26 @@ Raw notes. Not a post yet. Nothing here is final.
 
 - AI just makes things cheap.
 
+### 5. "AI makes people dumb"
+
+- Right now we think AI makes people dumb. A few examples:
+
+**Calculators**
+
+- When calculators came, anyone could suddenly do 104223.232 * 2232.4223 in under 10 seconds.
+- Today, if you see someone do that without a calculator, you would still double-check the answer with one.
+- You don't treat people as dumb for using a calculator to do this.
+- You still appreciate people who can do it fast by hand. But you don't consider them efficient.
+
+**Social media and phones (my generation)**
+
+- My generation was the first to grow up with social media and phones.
+- When they came, people feared they would cause distraction.
+  - They do, of course. But they also opened up information to everyone.
+- Newer generations were born with these tools as the first thing they saw. People said it would make them lazy.
+- Honestly, they use these tools much better and more efficiently, from a young age. They navigate things much faster than we would.
+- I think they trained their brains, from a younger age, to work well with these tools.
+- Sure, this comes at a cost: they don't go through the hardship of
+  - checking every answer in an encyclopedia, or
+  - in coding: writing every function by hand, crafting every line of code with care and best practices, etc.
+
