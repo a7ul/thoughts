@@ -22,3 +22,13 @@ If a photo is AI-generated, its value drops. I can generate a photo of me next t
 
 But if I lose my personal photo dump, I will be sad.
 
+## 2. If anyone can make a song, are songs still worth anything?
+
+The creator economy exploded. We have so many songs now, and making them became cheap.
+
+Yet we still cherish old songs. And we cherish new songs that have a meaning and are relatable.
+
+AI songs are amusing, but they don't seem to stick as much. There is no real story behind them. If a song is relatable and has a story behind it, it sticks.
+
+Humans love relatable, original stories. Those stories carry meaning and value.
+
