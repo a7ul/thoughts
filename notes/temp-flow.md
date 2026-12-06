@@ -54,7 +54,7 @@ My generation was the first to grow up with social media and phones. When they c
 
 Newer generations were born with these tools as the first thing they saw. People said it would make them lazy. Honestly, they use these tools much better and more efficiently, from a young age. They navigate things much faster than I do. I think they trained their brains, from a younger age, to work well with these tools.
 
-Sure, this comes at a cost. They don't go through the hardship of checking every answer in an encyclopedia. And in coding, of writing every function by hand, crafting every line of code with care and best practices.
+Sure, they didn't have to go through the hardship of checking every answer in an encyclopedia. So you lose all the surrounding information. You lose the nuances. You arrive at the answer faster, but you lose the how, the why, and the background story behind it.
 
 In effect, I believe we might stop thinking about code quality, or how code is crafted. We might stop thinking about how to put keyframes on a video editor timeline. We might stop thinking about how things work in depth.
 
