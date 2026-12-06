@@ -12,3 +12,5 @@ When I tried to stretch the question a bit, here are a few things that popped up
 
 When I doom scroll now, I can see that a decent portion of my feed is AI-generated, or at least edited with AI.
 
+Now anyone can generate a quality piece of art, or a photo, quickly. Almost all new trends are AI-generated photos.
+
