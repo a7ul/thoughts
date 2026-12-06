@@ -64,7 +64,7 @@ On the other hand, we will become really great at using the new tools. If we tre
 
 Maybe we're scared because we've always believed that our edge over other animals is our intelligence. We can think things through. They can't.
 
-And now our tools might be more intelligent than us.
+And now that our tools might be more intelligent than us, we are beginning to feel uneasy.
 
 But we've been here before. When our machines became stronger than us, we had the same fear. They could lift, pull and carry more than any of us ever could. We didn't become weaker. We learned to use them, and we built the modern world with them.
 
