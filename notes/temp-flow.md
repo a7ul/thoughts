@@ -60,6 +60,8 @@ AI will do the same to us. We might stop thinking about how code is crafted. We 
 
 But in return, we'll get really good at using the new tools. If we treat AI as a tool to automate with, our brains will adapt to it, just like theirs did.
 
+And that frees us up to tackle the harder problems we face.
+
 ## 4. So what is it?
 
 Maybe we're scared because we've always believed that our edge over other animals is our intelligence. We can think things through. They can't.
