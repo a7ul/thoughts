@@ -36,3 +36,5 @@ Then it must be the story, the script, right? But AI is great at writing.
 
 But a hit movie has something out of the ordinary, some sense of originality, that makes it different. This is where AI has its biggest disadvantage. It's great at producing ideas within a realm of possibilities, and it prefers the most probable outcomes over unexpected ones.
 
+
+I think it's not about whether a movie was crafted with AI or not. It has always been about originality, craft, and meaning that we relate to. With AI, the cost of making a movie has dropped. But making hits is still as hard as before.
