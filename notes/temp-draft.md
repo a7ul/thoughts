@@ -1,43 +1,41 @@
 # Why do we fear AI?
 
 > DRAFT. Not final. Built only from the ideas in notes/temp.md.
-> Style: Socratic. Ask questions, use your examples, don't hand over answers.
+> Style: Socratic. Use your examples, ask the questions that matter, and answer at the end.
 
-I don't have the answer to this one. I'm not sure anyone does yet. So instead of giving you my answer, I want to ask you a few questions. They're the questions I keep asking myself. See where they take you.
+Everyone seems to be afraid of AI right now. It will make us dumb. It will make everything worthless. It will be smarter than us. I've been thinking about why we feel this way, and I keep coming back to a few questions. Let's walk through them together.
 
 ## Is a thing valuable because it's hard to make?
 
-Think about the photos on your phone from your last trip. Taking them cost you nothing. You probably took hundreds. Now imagine you lost all of them tomorrow. Would you be sad?
+Think about the photos on your phone from your last trip. Taking them cost you nothing. You probably took hundreds. But if you lost all of them tomorrow, you'd be sad. I know I would.
 
-I would.
-
-Now think about a photo of you standing next to the Antarctic ice sheet. Or on Mars. I can generate that in a few seconds. It might amuse me. But would I back it up? Would I care if it got deleted?
+Now think about a photo of you next to the Antarctic ice sheet, or on Mars. I can generate that in a few seconds. It might amuse me. But I'd never back it up, and I wouldn't care if it got deleted.
 
 Both photos were cheap to make. So why does one feel priceless and the other feel like nothing?
 
-Try the same with music. We have more songs today than ever before. Anyone can make one. And yet, which songs do you go back to? The old ones? The ones that meant something to you at a certain time in your life? AI songs can be fun to hear once. How many of them have you played twice?
+The same thing happens with music. We have more songs today than ever before, and anyone can make one. Yet we still go back to the old ones, and to the new ones that mean something to us. AI songs are fun to hear once, but they don't stick. There's no real story behind them.
 
-Now movies. Video models can generate clips of anything. Do you rewatch them? Now think about your favourite animated movie. Every frame of it is artificial. The whole story is fiction. So why do you still love it?
+Movies too. Video models can generate clips of anything, but nobody rewatches them. And then there are animated movies. Every frame is artificial, and the whole story is fiction. We still love them, because the stories are relatable.
 
-If it's not about whether a human or a machine made it, what is it about?
+So it isn't about whether a human or a machine made it. It's about the meaning behind it.
 
 @figure(_diagrams/TODO-meaning.svg, "What separates the photo you protect from the one you forget?")
 
-So here's the question I'm left with: **if AI just makes things cheap, what is it actually taking away from us? And what is it leaving behind?**
+Which leaves the real question: **if AI just makes things cheap, what is it actually taking away from us?**
 
 ## Does AI make us dumb?
 
-When calculators came, anyone could suddenly multiply 104223.232 by 2232.4223 in under ten seconds.
+When calculators came, anyone could multiply 104223.232 by 2232.4223 in under ten seconds.
 
-If someone did that by hand in front of you today, what would you do? Wouldn't you check their answer with a calculator?
+If someone did that by hand in front of you today, you'd still check their answer with a calculator. You don't think people who use calculators are dumb. You might be impressed by someone who does it fast by hand, but you wouldn't call them efficient.
 
-And the person who used a calculator: do you think they're dumb? Or the person who did it by hand: are they impressive, or just slow?
+My generation was the first to grow up with phones and social media. People worried it would distract us, and that the next generation would be lazy. It did distract us. But it also opened up information to everyone. And kids today use these tools far faster and better than I ever could. They trained their brains for the tools they were given.
 
-My generation was the first to grow up with phones and social media. People worried it would distract us, and make the next generation lazy. Did it? Kids today navigate these tools faster and better than I ever could. Is that lazy? Or did they just train their brains for the tools they were given?
+There's a cost, of course. They never had to check every answer in an encyclopedia. With AI, the next engineers may never write every function by hand, or care how each line of code was crafted. The next video editors may never place a keyframe on a timeline. We might stop thinking about how things work in depth.
 
-There's a cost, of course. They never had to check every answer in an encyclopedia. And with AI, the next engineers may never write every function by hand, or care how each line was crafted. The next video editors may never place a keyframe on a timeline.
+But we'll get really good at using the new tools instead.
 
-Is that a loss? What exactly would we be losing? And is it the thing that actually mattered?
+So is that a loss? And if it is, was it the thing that actually mattered?
 
 ## What actually made us human?
 
@@ -45,41 +43,33 @@ We've always been proud that our intelligence is what sets us apart from other a
 
 But was it ever just our intelligence?
 
-Could we have built anything without fire, or the wheel, or writing? Has there ever been a version of human progress that wasn't our intelligence plus the tools we had at the time?
+We didn't get here on brains alone. We got here with fire, the wheel, writing, the printing press, the calculator, the internet. It has always been our intelligence plus the tools we had at the time. That pair is what moved us forward.
 
-@figure(_diagrams/TODO-intellect-tools.svg, "Intellect + fire, intellect + writing, intellect + calculator, intellect + AI. Was it ever not this pair?")
+@figure(_diagrams/TODO-intellect-tools.svg, "Intellect + fire, intellect + writing, intellect + calculator, intellect + AI. It was always this pair.")
 
-When our tools got stronger than us, we were scared of that too. Machines that could lift, pull and move more than any person. Did we lose something then? Or did we just learn to use them?
+When our tools got stronger than us, we were scared of that too. Machines could lift, pull and move more than any person. We didn't lose anything. We learned to use them.
 
-Now our tools are getting more intelligent than us. Why does this feel so different? Is it because the tools changed? Or because this time they got close to the one thing we thought was only ours?
+Now our tools are getting more intelligent than us. Why does this one feel so different? Maybe because this time, the tool got close to the one thing we thought was only ours.
 
 ## Who gets to have what?
 
-Think about a flight to another country. A holiday in a place you've never been. A car of your own. A portrait of yourself. Who had those a hundred years ago? Who has them today?
+A hundred years ago, flying to another country and holidaying somewhere new was for the rich. So was owning a car. So was having a portrait of yourself. Today, most people have all three.
 
-Every time our tools got better, something that only a few people could have ended up in the hands of most people. Has that ever not happened?
+Every time our tools got better, something that only a few could have ended up with most people.
 
-Now think about what AI is making cheap. It isn't one thing this time, like a flight or a car. It's making it cheap to build *new tools*. And those tools make it cheap to reach new goals. Which makes it cheaper to build the next tools.
+AI does the same, but with a twist. It isn't making one thing cheap, like a flight or a car. It's making it cheap to build *new tools*. Those tools make it cheap to reach new goals. And that makes it cheaper to build the next tools.
 
-@figure(_diagrams/TODO-tool-loop.svg, "Cheaper tools, cheaper goals, faster tool building. Where does that loop end?")
+@figure(_diagrams/TODO-tool-loop.svg, "Cheaper tools, cheaper goals, faster tool building. A loop, not a single step.")
 
-So what happens when that loop runs for a few years?
+So in a short time, things that only a few people in the world have today could reach most people. Good advice on personal finance. The money and the team to build an app, or start a business. The capital you need to start has already dropped a lot.
 
-What's something today that only a few people in the world get to have? Good advice on their personal finances? The money and the team to build an app, or start a business? What would change if most people had those?
-
-And what's on your list?
+What's on your list?
 
 ## Who are we comparing ourselves with?
 
-Do you ever compare yourself with your calculator? Do you feel threatened by it?
-
-Probably not. At some point we stopped measuring ourselves against it, and just started using it. It became part of what we can do.
+Nobody compares themselves with a calculator anymore. At some point we stopped measuring ourselves against it, and just started using it. It became part of what we can do.
 
 So why do we keep putting ourselves next to AI and asking which one is smarter?
-
-What if AI isn't something to compare ourselves with at all? What if it's just the newest thing in a toolbox we've been filling since the first stone tool? A tool we built, for us?
-
-What changes if you look at it that way?
 
 ## So, why do we fear AI?
 
@@ -94,4 +84,3 @@ And what does that tool actually do? **AI just makes things cheap.** Photos, son
 Every time our tools got better, things that only a few could have reached most people. AI will do the same, only faster. Because this time the tool builds more tools.
 
 So I don't think we should fear it. I think we should do what we did with the calculator. Stop comparing ourselves with it. Add it to the toolbox. And get really good at using it.
-
