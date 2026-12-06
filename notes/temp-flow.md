@@ -32,5 +32,5 @@ I don't believe we love a movie just because it was made by humans. If that were
 
 Then does it need real actors acting? But we have always had animated movies, and we love them. So that's not right either.
 
-Then it must be the story, and the meaning behind it. It's not about being AI-generated or not.
+Then it must be the story, and the meaning behind it.
 
