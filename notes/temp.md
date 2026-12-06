@@ -78,3 +78,9 @@ Raw notes. Not a post yet. Nothing here is final.
 - On the other hand, we will become really great at using the new tools (AI).
 - If we treat AI as a tool to automate, we will train our brains to be efficient at using the new tool.
 
+### 6. Every tool upgrade spreads things from the few to the masses
+
+- Every time our tools got an upgrade, things that only a few could access got distributed to the masses.
+- Examples:
+  - Airplane rides
+
