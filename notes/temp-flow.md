@@ -69,3 +69,7 @@ But maybe it never was just intelligence. It has always been our intelligence pl
 Now, if we consider AI as another tool in our arsenal, in net effect we just became 10x more efficient and powerful.
 
 Sure, what it means to be intelligent will change. It moves from who can do the task by hand, to who can use the new tools more efficiently.
+
+I think we should stop comparing AI with humans. You don't compare a calculator with a human anymore, do you? In the same way, what if we just treat AI as an extension of our ever-growing inventory of tools?
+
+With one exception: our tools have become smarter too, and they can create more tools for us.
