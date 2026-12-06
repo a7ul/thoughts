@@ -18,8 +18,6 @@ Which begs the question: are photos still worth anything?
 
 Taking photos has become cheap. Yet we still treasure our trip photos, and drawings someone made of us. I find them invaluable. They are cheap and easy to take, but extremely difficult to replicate.
 
-If a photo is AI-generated, does its value drop?
-
 When I generate a photo with ChatGPT, why don't I feel it has the same value?
 
 I can generate a photo of me next to the Antarctic ice sheet, or on Mars. It is not valuable to me. I might look at it and feel amused. But I have no urge to protect it, or to store it safely in the cloud so it doesn't get deleted.
