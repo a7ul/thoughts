@@ -34,3 +34,7 @@ Raw notes. Not a post yet. Nothing here is final.
   - We still love them, because their stories are relatable.
 - **So it's not about being AI-generated or not. The meaning behind a thing is what makes it valuable.**
 
+### 4. AI just makes things cheap
+
+- AI just makes things cheap.
+
