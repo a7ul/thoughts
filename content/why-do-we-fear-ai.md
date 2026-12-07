@@ -26,6 +26,8 @@ I can generate a photo of me next to the Antarctic ice sheet, or on Mars. I migh
 
 But if I lost my personal photo dump, I'd be sad.
 
+@figure(_diagrams/fear-photos.svg, "Both were free to make. Only one has a story, and only one is worth keeping.")
+
 Maybe it's the stories. Or the fact that you can't replicate that moment easily. **That's what makes it valuable.**
 
 ## Can AI create a hit movie, and will you watch it?
@@ -41,8 +43,6 @@ Does it need real actors, then? No. We've always had animated movies, and we lov
 Then it must be the story, the script, right? But AI is great at writing.
 
 A hit movie has something out of the ordinary. Some sense of originality that makes it different. And this is where AI has its biggest disadvantage. It's great at producing ideas within a realm of possibilities, but it prefers the most probable outcome over the unexpected one.
-
-@figure(_diagrams/fear-hit-movie.svg, "Rule out what doesn't make a hit, and what's left is originality. That's exactly where AI is weakest.")
 
 
 So I don't think it's about whether a movie was made with AI or not. It has always been about originality, craft, and meaning we can relate to. **AI has made movies cheaper to make. It hasn't made hits any easier.**
