@@ -203,7 +203,7 @@ ${THEME_SCRIPT}
 <h1>${escapeHtml(siteTitle)}</h1>
 <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"></button>
 </div>
-<p class="site-bio">Cofounder &amp; CTO at <a href="https://filed.com" target="_blank" rel="noopener">Filed</a>. He has been building software for about 11+ years. This is where he stores all of his secret thoughts.</p>
+<p class="site-bio">Cofounder &amp; CTO at <a href="https://filed.com" target="_blank" rel="noopener">Filed</a>. He has been building software for about 12+ years. This is where he stores all of his secret thoughts.</p>
 </header>
 ${items}
 <footer class="site-footer">Link to the old blog site: <a href="https://blog.atulr.com" target="_blank" rel="noopener">https://blog.atulr.com</a></footer>
