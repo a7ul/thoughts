@@ -10,9 +10,9 @@ When I tried to stretch the question a bit, here are a few things that popped up
 
 ## 1. If anyone can fake a photo, are photos still worth anything?
 
-When I doom scroll now, I can see that a decent portion of my feed is AI-generated, or at least edited with AI.
+When I doom scroll now, I can see that a decent portion of my feed is AI generated, or at least edited with AI.
 
-Now anyone can generate a quality piece of art, or a photo, quickly. Almost all new trends are AI-generated photos.
+Now anyone can generate a quality piece of art, or a photo, quickly. Almost all new trends are AI generated photos.
 
 Which begs the question: are photos still worth anything?
 
