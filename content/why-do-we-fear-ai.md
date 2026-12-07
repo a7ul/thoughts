@@ -108,7 +108,7 @@ So what happens when our tools get smarter?
 
 This time, it's not just one thing that gets cheaper, like a flight or a car. Building new tools has become cheap. That makes achieving new goals cheap. And that, in turn, speeds up how fast we build the next tools.
 
-@figure(_diagrams/fear-tool-loop.svg, "Cheaper tools make goals cheaper, which makes the next tools cheaper. A loop, not a single step.")
+@figure(_diagrams/fear-tool-loop.svg)
 
 
 Which means that in a short time span, things that only a few people in the world experience today can be experienced by most of us. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.

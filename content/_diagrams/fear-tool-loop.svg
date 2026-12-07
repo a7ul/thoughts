@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" style="max-width:100%;display:block;margin:0 auto" font-family="Geist, system-ui, -apple-system, sans-serif">
-  <rect x="0" y="0" width="680" height="330" rx="18" fill="var(--dwg-bg, #fcfbf8)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" style="max-width:100%;display:block;margin:0 auto" font-family="Geist, system-ui, -apple-system, sans-serif">
+  <rect x="0" y="0" width="680" height="280" rx="18" fill="var(--dwg-bg, #fcfbf8)"/>
   <rect x="245.0" y="30" width="190" height="62" rx="12" fill="var(--dwg-accent, #a5d8ff)"/>
   <path d="M257.2 30.3 C265.0 30.3 285.1 30.6 298.9 30.6 C312.8 30.7 326.7 30.7 340.3 30.6 C354.0 30.5 367.0 30.0 380.8 30.0 C394.7 29.9 415.6 30.1 423.4 30.1 C431.3 30.2 426.7 30.0 428.0 30.5 C429.3 31.0 430.4 32.1 431.5 33.3 C432.5 34.4 433.7 36.1 434.1 37.5 C434.6 38.9 434.2 37.6 434.3 41.6 C434.4 45.6 434.5 55.2 434.7 61.6 C434.8 67.9 435.3 75.9 435.3 79.7 C435.2 83.4 435.0 82.8 434.4 84.2 C433.8 85.6 432.8 86.9 431.6 88.1 C430.4 89.3 428.6 90.9 427.1 91.5 C425.6 92.0 430.1 91.4 422.6 91.6 C415.1 91.8 396.0 92.3 382.2 92.5 C368.4 92.7 353.6 92.7 339.7 92.6 C325.8 92.6 312.4 92.3 298.6 92.2 C284.7 92.2 264.4 92.6 256.7 92.4 C249.0 92.3 253.9 92.2 252.6 91.6 C251.3 90.9 250.0 89.5 248.9 88.3 C247.8 87.1 246.5 85.7 245.8 84.3 C245.0 82.8 244.7 83.2 244.5 79.4 C244.3 75.5 244.7 67.3 244.7 61.1 C244.7 54.9 244.3 46.2 244.5 42.2 C244.7 38.2 245.0 38.7 245.8 37.2 C246.5 35.8 247.8 34.5 248.8 33.5 C249.9 32.4 250.8 31.4 252.2 30.9 C253.6 30.4 249.4 30.4 257.2 30.3 Z" fill="none" stroke="var(--dwg-ink, #151515)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="340.0" y="58" font-size="15" font-weight="600" fill="var(--dwg-ink, #151515)" text-anchor="middle">building tools</text>
@@ -20,6 +20,4 @@
   <path d="M229.0 61.1 L239.0 61.0 L233.5 69.4" fill="none" stroke="var(--dwg-ink, #151515)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="340.0" y="150" font-size="14" font-weight="400" fill="var(--dwg-muted, #6b6862)" text-anchor="middle">a loop,</text>
   <text x="340.0" y="168" font-size="14" font-weight="400" fill="var(--dwg-muted, #6b6862)" text-anchor="middle">not a single step</text>
-  <text x="340.0" y="300" font-size="14" font-weight="500" fill="var(--dwg-ink, #151515)" text-anchor="middle">what was for the few  →  for most of us</text>
-  <text x="340.0" y="320" font-size="12" font-weight="400" fill="var(--dwg-muted, #6b6862)" text-anchor="middle">a finance manager · starting a business · a personal tutor</text>
 </svg>
