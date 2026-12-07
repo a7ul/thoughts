@@ -62,7 +62,7 @@ Sure, there's a cost. They never had to dig through an encyclopedia, or piece an
 
 AI will do the same to us. We might stop thinking about how code is crafted. We might stop placing keyframes on a video editor's timeline. We might stop learning how things work in depth.
 
-And that frees us up to tackle the harder problems.
+But the point is, it's a tradeoff. One that frees us up to tackle the harder problems.
 
 ## So what is it?
 
