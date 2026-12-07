@@ -14,7 +14,7 @@ When I tried to stretch the question a bit, a few more questions popped up. I th
 
 *The value was never in how hard it was to take.*
 
-When I doom scroll now, I can see that a decent portion of my feed is AI-generated, or at least edited with AI. Anyone can now generate a quality piece of art, or a photo, in seconds. Almost every new trend is an AI-generated photo.
+When I doom scroll now, I can see that a decent portion of my feed is AI generated, or at least edited with AI. Anyone can now generate a quality piece of art, or a photo, in seconds. Almost every new trend is an AI generated photo.
 
 Which begs the question: are photos still worth anything?
 
