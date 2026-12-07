@@ -26,8 +26,6 @@ I can generate a photo of me next to the Antarctic ice sheet, or on Mars. I migh
 
 But if I lost my personal photo dump, I'd be sad.
 
-@figure(_diagrams/fear-photos.svg, "Both were free to make. Only one has a story, and only one is worth keeping.")
-
 Maybe it's the stories. Or the fact that you can't replicate that moment easily. **That's what makes it valuable.**
 
 ## Can AI create a hit movie, and will you watch it?
