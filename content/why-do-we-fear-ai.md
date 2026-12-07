@@ -12,8 +12,6 @@ When I tried to stretch the question a bit, a few more questions popped up. I th
 
 ## If anyone can fake a photo, are photos still worth anything?
 
-*The value was never in how hard it was to take.*
-
 When I doom scroll now, I can see that a decent portion of my feed is AI generated, or at least edited with AI. Anyone can now generate a quality piece of art, or a photo, in seconds. Almost every new trend is an AI generated photo.
 
 Taking photos has been cheap for a long time. Yet we still treasure our trip photos, and the drawings someone made of us. I find them invaluable. They were cheap and easy to take, but they're extremely difficult to replicate.
@@ -24,7 +22,9 @@ I can generate a photo of me next to the Antarctic ice sheet, or on Mars. I migh
 
 But if I lost my personal photo dump, I'd be sad.
 
-Maybe it's the stories. Or the fact that you can't replicate that moment easily. **That's what makes it valuable.**
+Maybe it's the stories. Or the fact that you can't replicate that moment easily. That's what makes it valuable.
+
+**The value was never in how hard it was to take.**
 
 ## Can AI create a hit movie, and will you watch it?
 
