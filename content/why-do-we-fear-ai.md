@@ -50,7 +50,7 @@ I hear this quite often, and I get the fear. But whenever I hear it, I remember 
 
 > Around 2,400 years ago, Socrates worried that writing would make people forgetful, because they would stop using their memories.
 
-Of course, Socrates couldn't have imagined AI. So let's think about it from our own timeline.
+Of course, Socrates couldn't have imagined AI, but I imagine he would have said the same thing about it too. So let's think about it from our own timeline.
 
 When calculators came, anyone could suddenly do 104223.232 × 2232.4223 in under 10 seconds. Today, if you saw someone do that by hand, you'd still double-check the answer with a calculator. You don't think people are dumb for using one. You might be impressed by someone who can do it fast in their head, but you wouldn't call them efficient.
 
