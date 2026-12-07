@@ -42,6 +42,7 @@ Then it must be the story, the script, right? But AI is great at writing.
 
 A hit movie has something out of the ordinary. Some sense of originality that makes it different. And this is where AI has its biggest disadvantage. It's great at producing ideas within a realm of possibilities, but it prefers the most probable outcome over the unexpected one.
 
+
 So I don't think it's about whether a movie was made with AI or not. It has always been about originality, craft, and meaning we can relate to. **AI has made movies cheaper to make. It hasn't made hits any easier.**
 
 ## Is AI making us dumb?
@@ -78,6 +79,9 @@ But we've been here before. When our machines became stronger than us, we had th
 
 So maybe our edge was never just intelligence. **It has always been our intelligence plus the tools we built and used.** A human alone can't fly, cross an ocean, or talk to someone on the other side of the world. A human with the right tools can do all of it.
 
+@figure(_diagrams/fear-intellect-tools.svg, "Only the tool changes. AI is the first one that can build tools of its own.")
+
+
 If we look at AI as just another tool in that arsenal, then in net effect we just became 10x more efficient and powerful.
 
 Sure, what it means to be intelligent will change. It will move from who can do the task by hand, to who can use the new tools best.
@@ -103,6 +107,9 @@ Not long ago, flying to another country and travelling to new places was only fo
 So what happens when our tools get smarter?
 
 This time, it's not just one thing that gets cheaper, like a flight or a car. Building new tools has become cheap. That makes achieving new goals cheap. And that, in turn, speeds up how fast we build the next tools.
+
+@figure(_diagrams/fear-tool-loop.svg, "Cheaper tools make goals cheaper, which makes the next tools cheaper. A loop, not a single step.")
+
 
 Which means that in a short time span, things that only a few people in the world experience today can be experienced by most of us. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.
 
