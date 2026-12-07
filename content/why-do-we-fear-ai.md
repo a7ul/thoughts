@@ -20,7 +20,7 @@ So when I generate a photo with ChatGPT, why don't I feel it has the same value?
 
 I can generate a photo of me next to the Antarctic ice sheet, or on Mars. I might look at it and feel amused. But I have no urge to protect it, or to store it safely in the cloud so it doesn't get deleted.
 
-But if I lost my personal photo dump, I'd be sad.
+But if I lost my personal photo dump, it would hurt quite a bit.
 
 Maybe it's the stories. Or the fact that you can't replicate that moment easily. That's what makes it valuable.
 
