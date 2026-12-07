@@ -24,7 +24,7 @@ But if I lost my personal photo dump, it would hurt quite a bit.
 
 Maybe it's the stories. Or the fact that you can't replicate that moment easily. That's what makes it valuable.
 
-**The value was never in how hard it was to take.**
+The value was never in how hard it was to take.
 
 ## Can AI create a hit movie, and will you watch it?
 
@@ -40,7 +40,7 @@ Then it must be the story, the script, right? But AI is great at writing.
 
 A hit movie has something out of the ordinary. Some sense of originality that makes it different. And this is where AI has its biggest disadvantage. It's great at producing ideas within a realm of possibilities, but it prefers the most probable outcome over the unexpected one.
 
-So I don't think it's about whether a movie was made with AI or not. It has always been about originality, craft, and meaning we can relate to. **AI has made movies cheaper to make. It hasn't made hits any easier.**
+So I don't think it's about whether a movie was made with AI or not. It has always been about originality, craft, and meaning we can relate to. AI has made movies cheaper to make. It hasn't made hits any easier.
 
 ## Is AI making us dumb?
 
@@ -62,7 +62,7 @@ Sure, there's a cost. They never had to dig through an encyclopedia, or piece an
 
 AI will do the same to us. We might stop thinking about how code is crafted. We might stop placing keyframes on a video editor's timeline. We might stop learning how things work in depth.
 
-**And that frees us up to tackle the harder problems.**
+And that frees us up to tackle the harder problems.
 
 ## So what is it?
 
@@ -74,7 +74,7 @@ And now that our tools might be more intelligent than us, we're beginning to fee
 
 But we've been here before. When our machines became stronger than us, we had the same fear. They could lift, pull and carry more than any of us ever could. We didn't become weaker. We learned to use them, and we built the modern world with them.
 
-So maybe our edge was never just intelligence. **It has always been our intelligence plus the tools we built and used.** A human alone can't fly, cross an ocean, or talk to someone on the other side of the world. A human with the right tools can do all of it.
+So maybe our edge was never just intelligence. It has always been our intelligence plus the tools we built and used. A human alone can't fly, cross an ocean, or talk to someone on the other side of the world. A human with the right tools can do all of it.
 
 @figure(_diagrams/fear-intellect-tools.svg, "Now our tool makes more tools.")
 
@@ -88,7 +88,7 @@ With one big exception.
 
 Every tool we've ever had, we had to build ourselves. A hammer never made a better hammer. A calculator never designed the next calculator. Every single upgrade, from the wheel to the internet, had to come from a human mind, one at a time.
 
-**For the first time, our tools have become smart enough to build more tools for us.** And those tools can help build the next ones.
+For the first time, our tools have become smart enough to build more tools for us. And those tools can help build the next ones.
 
 That's not just a better tool. That changes how fast everything moves from here.
 
