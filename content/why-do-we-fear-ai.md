@@ -28,8 +28,6 @@ The value was never in how hard it was to take.
 
 ## Can AI create a hit movie, and will you watch it?
 
-*Making movies got cheap. Making hits didn't.*
-
 Movies are stories. And if there's one thing we love, it's stories.
 
 I don't believe we love a movie because it was made by humans. If that were true, we wouldn't have so many shitty movies that no one wants to watch.
@@ -43,8 +41,6 @@ A hit movie has something out of the ordinary. Some sense of originality that ma
 So I don't think it's about whether a movie was made with AI or not. It has always been about originality, craft, and meaning we can relate to. AI has made movies cheaper to make. It hasn't made hits any easier.
 
 ## Is AI making us dumb?
-
-*Every new tool has been accused of this.*
 
 I hear this quite often, and I get the fear. But whenever I hear it, I remember something I read about Socrates.
 
@@ -62,11 +58,9 @@ Sure, there's a cost. They never had to dig through an encyclopedia, or piece an
 
 AI will do the same to us. We might stop thinking about how code is crafted. We might stop placing keyframes on a video editor's timeline. We might stop learning how things work in depth.
 
-But the point is, it's a tradeoff. One that frees us up to tackle the harder problems.
+Every new tool has been accused of making us dumb. But the point is, it's a tradeoff, and one that frees us up to tackle harder problems.
 
 ## So what is it?
-
-*Maybe it was never just our intelligence.*
 
 Maybe we're scared because we've always believed that our edge over other animals is our intelligence. We can think things through. They can't.
 
@@ -94,8 +88,6 @@ That's not just a better tool. That changes how fast everything moves from here.
 
 ## The age of abundance
 
-*What was once for the few, is about to be for everyone.*
-
 Every time our tools got an upgrade, things that only a few could access got distributed to the masses.
 
 Not long ago, flying to another country and travelling to new places was only for the rich. So was owning a personal car. So was having a portrait of yourself. Today, most people have all three.
@@ -105,6 +97,8 @@ This time, it's not just one thing that gets cheaper, like a flight or a car. Bu
 @figure(_diagrams/fear-tool-loop.svg)
 
 Which means that in a short time span, things that only a few people in the world experience today can be experienced by most of us. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.
+
+What was once for the few is about to be for everyone.
 
 ## So, why do we fear AI?
 
