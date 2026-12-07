@@ -16,8 +16,6 @@ When I tried to stretch the question a bit, a few more questions popped up. I th
 
 When I doom scroll now, I can see that a decent portion of my feed is AI generated, or at least edited with AI. Anyone can now generate a quality piece of art, or a photo, in seconds. Almost every new trend is an AI generated photo.
 
-Which begs the question: are photos still worth anything?
-
 Taking photos has been cheap for a long time. Yet we still treasure our trip photos, and the drawings someone made of us. I find them invaluable. They were cheap and easy to take, but they're extremely difficult to replicate.
 
 So when I generate a photo with ChatGPT, why don't I feel it has the same value?
@@ -34,14 +32,13 @@ Maybe it's the stories. Or the fact that you can't replicate that moment easily.
 
 Movies are stories. And if there's one thing we love, it's stories.
 
-So what makes us love a movie? I don't believe it's because it was made by humans. If that were true, we wouldn't have so many shitty movies that no one wants to watch.
+I don't believe we love a movie because it was made by humans. If that were true, we wouldn't have so many shitty movies that no one wants to watch.
 
 Does it need real actors, then? No. We've always had animated movies, and we love them.
 
 Then it must be the story, the script, right? But AI is great at writing.
 
 A hit movie has something out of the ordinary. Some sense of originality that makes it different. And this is where AI has its biggest disadvantage. It's great at producing ideas within a realm of possibilities, but it prefers the most probable outcome over the unexpected one.
-
 
 So I don't think it's about whether a movie was made with AI or not. It has always been about originality, craft, and meaning we can relate to. **AI has made movies cheaper to make. It hasn't made hits any easier.**
 
@@ -81,7 +78,6 @@ So maybe our edge was never just intelligence. **It has always been our intellig
 
 @figure(_diagrams/fear-intellect-tools.svg, "Now our tool makes more tools.")
 
-
 If we look at AI as just another tool in that arsenal, then in net effect we just became 10x more efficient and powerful.
 
 Sure, what it means to be intelligent will change. It will move from who can do the task by hand, to who can use the new tools best.
@@ -104,12 +100,9 @@ Every time our tools got an upgrade, things that only a few could access got dis
 
 Not long ago, flying to another country and travelling to new places was only for the rich. So was owning a personal car. So was having a portrait of yourself. Today, most people have all three.
 
-So what happens when our tools get smarter?
-
 This time, it's not just one thing that gets cheaper, like a flight or a car. Building new tools has become cheap. That makes achieving new goals cheap. And that, in turn, speeds up how fast we build the next tools.
 
 @figure(_diagrams/fear-tool-loop.svg)
-
 
 Which means that in a short time span, things that only a few people in the world experience today can be experienced by most of us. Be it getting a manager for your personal finances, building a business, or getting a personal tutor for your kids.
 
