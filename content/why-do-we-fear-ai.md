@@ -79,7 +79,7 @@ But we've been here before. When our machines became stronger than us, we had th
 
 So maybe our edge was never just intelligence. **It has always been our intelligence plus the tools we built and used.** A human alone can't fly, cross an ocean, or talk to someone on the other side of the world. A human with the right tools can do all of it.
 
-@figure(_diagrams/fear-intellect-tools.svg, "Only the tool changes. AI is the first one that can build tools of its own.")
+@figure(_diagrams/fear-intellect-tools.svg, "Now our tool makes more tools.")
 
 
 If we look at AI as just another tool in that arsenal, then in net effect we just became 10x more efficient and powerful.
